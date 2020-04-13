@@ -1,0 +1,3 @@
+![](https://en.everybodywiki.com/images/2/27/Derilorus.jpg)
+
+Deri Lorus, an Indian Music Artist. He was born on October 29. Born and brought up in Chennai, Deri Lorus started playing music at the age of 12. He began taking piano lessons as a kid. Deri started off on the piano keyboard and later learnt guitar and drums along with his brother Dan Emil Joshua. At the age of 14, he started playing for church programs and Christian events. He started playing at his church Bethel Christian Assembly every Sunday. He had inspired by watching various leading musicians. Deri spent hours jamming with friends. He and his brother started a record label called D Flat Records. He still loves to give a quality of music.
